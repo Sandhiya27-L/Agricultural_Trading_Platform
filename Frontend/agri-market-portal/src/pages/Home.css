@@ -1,0 +1,440 @@
+/* Color Palette */
+:root {
+  --primary-green: #2d5a27;
+  --accent-green: #78b833;
+  --bg-light: #f9fdf9;
+  --text-dark: #333;
+  --white: #ffffff;
+}
+
+.landing-page {
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 5%;
+  background: var(--white);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.portal-logo {
+  font-weight: 800;
+  color: var(--primary-green);
+  font-size: 1.4rem;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+/* Remove the old .nav-links a and add this */
+.nav-btn {
+  background: none;
+  border: none;
+  color: var(--text-dark);
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 5px 0;
+  transition: all 0.3s ease;
+  position: relative;
+  font-family: inherit; /* Ensures it matches your body font */
+}
+
+.nav-btn:hover {
+  color: var(--primary-green);
+}
+
+/* Optional: Add an underline that appears on hover */
+.nav-btn::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: var(--accent-green);
+  transition: width 0.3s ease;
+}
+
+.nav-btn:hover::after {
+  width: 100%;
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 0.5rem;
+}
+
+.farmer-btn { background: var(--primary-green); color: white; }
+.retailer-btn { background: var(--accent-green); color: white; }
+.admin-btn {
+  background-color: #0f172a;
+  color: white;
+  border: 1px solid #334155;
+}
+
+.admin-btn:hover {
+  background-color: #020617;
+}
+
+
+/* Hero */
+.hero {
+  height: 85vh;
+  /* If you are NOT using the 'bg' import in JS, keep the URL here. 
+     If you ARE using the 'bg' import, you can remove the url() line below. */
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+              url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  flex-direction: column; /* Ensures vertical stack */
+  justify-content: center; /* Centers vertically */
+  align-items: center;     /* Centers horizontally */
+  color: white;
+  text-align: center;
+  padding: 0 20px;
+}
+
+/* New wrapper to ensure text stays contained and centered */
+.hero-content {
+  max-width: 850px;
+  width: 100%;
+}
+
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem); /* Responsive font size */
+  font-weight: 800;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  margin-bottom: 0.5rem;
+  opacity: 0.9;
+}
+
+.hero-cards {
+  display: flex;
+  gap: 25px;
+  margin-top: 3rem;
+  justify-content: center; /* Ensures buttons center if they wrap on mobile */
+  flex-wrap: wrap;         /* Allows buttons to stack on small screens */
+}
+
+.reg-card {
+  background: rgba(255, 255, 255, 0.95); /* Clean white */
+  color: #1a3317; /* Dark green text for better contrast */
+  padding: 1.2rem 2.2rem;
+  border-radius: 15px;
+  font-weight: 600;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.reg-card strong {
+  color: #2d5a27; /* Highlight the role */
+  display: block; /* Puts the role on a new line for a cleaner look */
+  font-size: 1.3rem;
+}
+
+/* Hover Effect */
+.reg-card:hover {
+  transform: translateY(-8px);
+  background: #ffffff;
+  box-shadow: 0 20px 40px rgba(120, 184, 51, 0.2);
+  border-color: #78b833;
+}
+/* Features */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 5rem 10%;
+  background: var(--bg-light);
+}
+
+.feature-card {
+  background: white;
+  padding: 2.5rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+  border-top: 5px solid var(--accent-green);
+}
+
+/* Functions */
+.functions {
+  padding: 5rem 10%;
+}
+
+.func-container {
+  display: flex;
+  gap: 3rem;
+}
+
+.func-column {
+  flex: 1;
+  background: #f0f4f0;
+  padding: 2.5rem;
+  border-radius: 15px;
+}
+
+.func-column h2 { color: var(--primary-green); margin-bottom: 1.5rem; }
+.func-column ul { list-style: none; line-height: 2.5; }
+
+/* Why Choose & About */
+.about {
+  padding: 5rem 20%;
+  text-align: center;
+  line-height: 1.8;
+}
+
+.section-title h2 { color: var(--primary-green); }
+.underline { width: 60px; height: 4px; background: var(--accent-green); margin: 10px auto; }
+
+/* Footer */
+.footer {
+  background: linear-gradient(to bottom, #1e3a1a, #122210);
+  color: #f0f0f0;
+  padding-top: 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr;
+  gap: 60px;
+  padding: 0 5%;
+}
+
+/* Brand Section */
+.footer-logo {
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+.footer-logo span {
+  color: #78b833; /* Accent green */
+}
+
+.footer-description {
+  color: #adb5bd;
+  line-height: 1.8;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+/* Contact Items Styling */
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.contact-item .icon {
+  background: rgba(120, 184, 51, 0.15);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.contact-item p {
+  font-size: 0.95rem;
+  color: #adb5bd;
+}
+
+/* Links Layout */
+.footer-col h4 {
+  color: #fff;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+  position: relative;
+}
+
+.footer-col h4::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 30px;
+  height: 2px;
+  background: #78b833;
+}
+
+.links-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.foot-link {
+  text-align: left;
+  background: none;
+  border: none;
+  color: #adb5bd;
+  padding: 8px 0;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.foot-link:hover {
+  color: #78b833;
+  padding-left: 5px;
+}
+
+/* Social Icons */
+.social-icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border-radius: 50%;
+  margin-right: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  background: #78b833;
+  border-color: #78b833;
+}
+
+/* Footer Bottom Area */
+.footer-bottom {
+  margin-top: 60px;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 25px 5%;
+}
+
+.bottom-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.legal-btn {
+  background: none;
+  border: none;
+  color: #888;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+.legal-btn:hover { color: #fff; }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+.why-choose {
+  padding: 80px 10%;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.section-header h2 {
+  font-size: 2.5rem;
+  color: #1a3317;
+  margin-top: 10px;
+}
+
+.badge {
+  background: #eef5ee;
+  color: #2d5a27;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.why-card {
+  padding: 40px 30px;
+  background: #fdfdfd;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+.why-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(45, 90, 39, 0.1);
+  border-color: #78b833;
+}
+
+.why-icon {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  background: #f0f4f0;
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+}
+
+.why-card h3 {
+  color: #2d5a27;
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+}
+
+.why-card p {
+  color: #666;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Add a subtle decorative leaf or circle in the background of the card */
+.why-card::after {
+  content: '';
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  width: 80px;
+  height: 80px;
+  background: rgba(120, 184, 51, 0.05);
+  border-radius: 50%;
+}

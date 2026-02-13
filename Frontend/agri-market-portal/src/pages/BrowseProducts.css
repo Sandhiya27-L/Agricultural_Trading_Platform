@@ -1,0 +1,119 @@
+.browse-container {
+  padding: 20px;
+}
+
+/* TITLE */
+.browse-container h1 {
+  margin-bottom: 15px;
+  color: #1b5e20;
+}
+
+/* SEARCH */
+.search-box {
+  width: 320px;
+  max-width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* GRID */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.product-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* IMAGE */
+.product-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* TEXT */
+.product-card h3 {
+  font-size: 18px;
+  margin: 8px 0;
+  color: #333;
+}
+
+.product-card p {
+  margin: 4px 0;
+  color: #555;
+}
+
+.product-category {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #777;
+}
+
+
+/* FARMER NAME */
+.farmer-name {
+  font-size: 14px;
+  color: #2e7d32;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+/* PRICE */
+.product-price {
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+/* BUTTON */
+.product-card button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  background: #1b5e20;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.product-card button:hover {
+  background: #2e7d32;
+}
+
+/* EMPTY MESSAGE */
+.no-products {
+  font-size: 16px;
+  color: #777;
+  margin-top: 30px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .product-card img {
+    height: 140px;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+}

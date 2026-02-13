@@ -1,0 +1,68 @@
+.auth-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.6)),
+    url("../../assets/farm.jpg") center / cover no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+.auth-container {
+  width: 400px;
+  margin: 100px auto;
+  background: rgba(0, 0, 0, 0.6); /* semi-transparent black */
+  padding: 30px;
+  border-radius: 15px;
+  color: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.auth-container h2 {
+  margin-bottom: 20px;
+}
+
+.auth-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+}
+
+.auth-container button {
+  width: 95%;
+  padding: 12px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: green;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-container button:hover {
+  background-color: darkgreen;
+}
+
+.auth-link {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.auth-link span {
+  color: #4caf50;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.auth-link span:hover {
+  text-decoration: underline;
+}

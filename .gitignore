@@ -1,0 +1,20 @@
+# Ignore node modules
+node_modules/
+Frontend/node_modules/
+
+# Ignore VS Code history
+.history/
+Frontend/.history/
+
+# Ignore build folders
+build/
+dist/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+backend/farmerretailer/uploads/

@@ -1,0 +1,113 @@
+/* Container */
+.help-container {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f7f8fa;
+}
+
+/* Page title */
+.help-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #333;
+}
+
+/* Input fields */
+.help-container input,
+.help-container textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+  margin-bottom: 15px;
+  transition: border-color 0.2s;
+}
+
+.help-container input:focus,
+.help-container textarea:focus {
+  border-color: #1976d2;
+  outline: none;
+}
+
+/* Submit button */
+.help-container button {
+  background-color: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.help-container button:hover {
+  background-color: #155fa0;
+}
+
+/* Ticket card */
+.ticket-card {
+  background-color: #fff;
+  padding: 18px 20px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.ticket-card:hover {
+  transform: scale(1.02);
+}
+
+/* Ticket header (subject + status) */
+.ticket-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Status badge */
+.ticket-status {
+  padding: 4px 12px;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+/* Status colors */
+.status-replied {
+  background-color: #28a745; /* green */
+}
+
+.status-pending {
+  background-color: #ffc107; /* yellow */
+}
+
+.status-other {
+  background-color: #6c757d; /* grey */
+}
+
+/* Replies container */
+.replies-container {
+  margin-top: 12px;
+  padding-left: 12px;
+  border-left: 3px solid #ccc;
+}
+
+.reply-item {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #555;
+}
+
+.reply-item i {
+  color: #888;
+  font-style: italic;
+}

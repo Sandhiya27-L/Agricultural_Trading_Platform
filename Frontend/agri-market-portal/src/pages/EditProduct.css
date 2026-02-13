@@ -1,0 +1,23 @@
+.edit-product-container {
+  max-width: 400px;
+  margin: 40px auto;
+}
+
+.edit-product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.edit-product-form input {
+  padding: 10px;
+  font-size: 14px;
+}
+
+.edit-product-form button {
+  padding: 10px;
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
