@@ -1,1 +1,1 @@
-# Dev-of-a-Web-Based-Farmer-to-Retailer-Trading-Platform-for-Efficient-Agric-Tran_Dec_Batch-7_2025
+Farmer-Retailer Agricultural Trading Platform
